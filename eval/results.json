@@ -1,0 +1,1734 @@
+{
+ "at": "2026-12-13T00:05:27.010Z",
+ "aggregate": {
+  "crate": {
+   "passRate": 1,
+   "link": 0.305,
+   "documented": 0.664,
+   "tempo": 0.62,
+   "energyJump": 0.583,
+   "families": 2.44,
+   "depth": 1.98,
+   "artistRepeat": 0.074,
+   "novelty": 0.924
+  },
+  "graphRank": {
+   "passRate": 0.56,
+   "link": 0.345,
+   "documented": 0.809,
+   "tempo": 0.545,
+   "energyJump": 1.644,
+   "families": 2.12,
+   "depth": 1.816,
+   "artistRepeat": 0.317,
+   "novelty": 0.844
+  },
+  "tagRank": {
+   "passRate": 0.72,
+   "link": 0.124,
+   "documented": 0.363,
+   "tempo": 0.555,
+   "energyJump": 0.921,
+   "families": 2.12,
+   "depth": 1.872,
+   "artistRepeat": 0.166,
+   "novelty": 0.848
+  }
+ },
+ "rows": [
+  {
+   "id": "S01",
+   "text": "Five tracks following David Morales - Needin' U without staying exclusively in house",
+   "read": "Starting from Needin' U. Crossing genres wherever a real connection exists.",
+   "ms": 55.2,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.309,
+     "documented": 0.75,
+     "tempo": 0.7027627273007935,
+     "jump": 0.75,
+     "families": 2,
+     "depth": 2,
+     "repeat": 0,
+     "novelty": 0.8
+    },
+    "graphRank": {
+     "pass": false,
+     "fails": [
+      "too few genres"
+     ],
+     "link": 0.45,
+     "documented": 1,
+     "tempo": 0.630152329749104,
+     "jump": 1,
+     "families": 1,
+     "depth": 2.4,
+     "repeat": 0.16666666666666663,
+     "novelty": 0.8
+    },
+    "tagRank": {
+     "pass": false,
+     "fails": [
+      "too few genres"
+     ],
+     "link": 0.018,
+     "documented": 0.25,
+     "tempo": 0.8818416181914331,
+     "jump": 0.25,
+     "families": 1,
+     "depth": 1.6,
+     "repeat": 0,
+     "novelty": 0.8
+    }
+   },
+   "tracks": [
+    "David Morales - Needin' U",
+    "Inner Life - Ain't No Mountain High Enough",
+    "Frankie Knuckles, Jamie Principle - Baby Wants to Ride",
+    "First Choice - Let No Man Put Asunder",
+    "Nuyorican Soul, India - Runaway"
+   ],
+   "whys": [
+    "documented",
+    "documented",
+    "documented",
+    "sonic"
+   ]
+  },
+  {
+   "id": "S02",
+   "text": "High-energy hip-hop following Too $hort - Blow the Whistle",
+   "read": "Starting from Blow the Whistle. High energy.",
+   "ms": 19,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.293,
+     "documented": 0.5555555555555556,
+     "tempo": 0.5499999999999999,
+     "jump": 0.2222222222222222,
+     "families": 1,
+     "depth": 1.6,
+     "repeat": 0.18181818181818177,
+     "novelty": 0.8
+    },
+    "graphRank": {
+     "pass": false,
+     "fails": [
+      "off-genre",
+      "energy"
+     ],
+     "link": 0.332,
+     "documented": 0.8888888888888888,
+     "tempo": 0.5166666666666667,
+     "jump": 2.5555555555555554,
+     "families": 2,
+     "depth": 1.6,
+     "repeat": 0.36363636363636365,
+     "novelty": 0.7
+    },
+    "tagRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.082,
+     "documented": 0.2222222222222222,
+     "tempo": 0.5166666666666666,
+     "jump": 0.4444444444444444,
+     "families": 2,
+     "depth": 1.7,
+     "repeat": 0.18181818181818177,
+     "novelty": 0.8
+    }
+   },
+   "tracks": [
+    "Too $hort - Blow the Whistle",
+    "Saweetie - Tap In",
+    "Lil Jon - Get Low",
+    "Keak da Sneak - Super Hyphy",
+    "E-40, Keak da Sneak - Tell Me When to Go",
+    "Mac Dre - Feelin' Myself",
+    "Beastie Boys - Shake Your Rump",
+    "Run-DMC - Walk This Way",
+    "Missy Elliott - Work It",
+    "Mac Dre - Thizzelle Dance"
+   ],
+   "whys": [
+    "documented",
+    "documented",
+    "sonic",
+    "documented",
+    "sonic",
+    "sonic",
+    "documented",
+    "documented",
+    "sonic"
+   ]
+  },
+  {
+   "id": "S03",
+   "text": "Frankie Knuckles - Your Love, maintain the groove",
+   "read": "Starting from Your Love. Groove first.",
+   "ms": 41.5,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.325,
+     "documented": 0.8888888888888888,
+     "tempo": 0.9534421427076794,
+     "jump": 0.3333333333333333,
+     "families": 2,
+     "depth": 1.9,
+     "repeat": 0.16666666666666663,
+     "novelty": 0.8
+    },
+    "graphRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.289,
+     "documented": 0.7777777777777778,
+     "tempo": 0.922830930402478,
+     "jump": 1.3333333333333333,
+     "families": 2,
+     "depth": 1.7,
+     "repeat": 0.3846153846153846,
+     "novelty": 0.8
+    },
+    "tagRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.133,
+     "documented": 0.4444444444444444,
+     "tempo": 0.7715963625012434,
+     "jump": 1.5555555555555556,
+     "families": 2,
+     "depth": 2.2,
+     "repeat": 0.3571428571428571,
+     "novelty": 0.9
+    }
+   },
+   "tracks": [
+    "Frankie Knuckles, Jamie Principle - Your Love",
+    "Robert Owens - I'll Be Your Friend",
+    "Phuture - Acid Tracks",
+    "Ten City - That's the Way Love Is",
+    "Frankie Knuckles, Jamie Principle - Baby Wants to Ride",
+    "First Choice - Let No Man Put Asunder",
+    "Teddy Pendergrass - You Can't Hide from Yourself",
+    "MFSB - TSOP (The Sound of Philadelphia)",
+    "Harold Melvin & the Blue Notes - Don't Leave Me This Way",
+    "Double Exposure - Ten Percent"
+   ],
+   "whys": [
+    "sonic",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented"
+   ]
+  },
+  {
+   "id": "S04",
+   "text": "Missy Elliott - Work It, explore the samples",
+   "read": "Starting from Work It. Following samples, covers and remixes.",
+   "ms": 38.1,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.498,
+     "documented": 1,
+     "tempo": 0.5,
+     "jump": 1.4444444444444444,
+     "families": 4,
+     "depth": 1.6,
+     "repeat": 0.09999999999999998,
+     "novelty": 0.9
+    },
+    "graphRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.335,
+     "documented": 0.8888888888888888,
+     "tempo": 0.4666666666666667,
+     "jump": 1.4444444444444444,
+     "families": 4,
+     "depth": 1.3,
+     "repeat": 0.30000000000000004,
+     "novelty": 1
+    },
+    "tagRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.019,
+     "documented": 0,
+     "tempo": 0.5499999999999999,
+     "jump": 0.5555555555555556,
+     "families": 1,
+     "depth": 1.7,
+     "repeat": 0.09999999999999998,
+     "novelty": 1
+    }
+   },
+   "tracks": [
+    "Missy Elliott - Work It",
+    "Run-DMC - Peter Piper",
+    "Bob James - Take Me to the Mardi Gras",
+    "Rage Against the Machine - Renegades of Funk",
+    "Incredible Bongo Band - Apache",
+    "Grandmaster Flash - The Adventures of Grandmaster Flash on the Wheels of Steel",
+    "Chic - Good Times",
+    "The Sugarhill Gang - Rapper's Delight",
+    "Missy Elliott - Get Ur Freak On",
+    "Cybotron - Clear"
+   ],
+   "whys": [
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented"
+   ]
+  },
+  {
+   "id": "S05",
+   "text": "Primus - Jerry Was a Race Car Driver, cross genres",
+   "read": "Starting from Jerry Was a Race Car Driver. Crossing genres wherever a real connection exists.",
+   "ms": 35,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.34,
+     "documented": 0.8888888888888888,
+     "tempo": 0.4142557651991614,
+     "jump": 0.7777777777777778,
+     "families": 5,
+     "depth": 1.5,
+     "repeat": 0,
+     "novelty": 0.8
+    },
+    "graphRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.141,
+     "documented": 0.2222222222222222,
+     "tempo": 0.44999999999999996,
+     "jump": 2.7777777777777777,
+     "families": 2,
+     "depth": 1.5,
+     "repeat": 0.19999999999999996,
+     "novelty": 0.8
+    },
+    "tagRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.155,
+     "documented": 0.2222222222222222,
+     "tempo": 0.5500000000000002,
+     "jump": 1.1111111111111112,
+     "families": 4,
+     "depth": 1.8,
+     "repeat": 0.09090909090909094,
+     "novelty": 0.9
+    }
+   },
+   "tracks": [
+    "Primus - Jerry Was a Race Car Driver",
+    "Parliament - Flash Light",
+    "Red Hot Chili Peppers - Give It Away",
+    "Run-DMC - Walk This Way",
+    "Rage Against the Machine - Renegades of Funk",
+    "James Brown - Give It Up or Turnit a Loose",
+    "Public Enemy - Fight the Power",
+    "Lyn Collins - Think (About It)",
+    "Fela Kuti - Expensive Shit",
+    "Barbara Tucker - Beautiful People"
+   ],
+   "whys": [
+    "sonic",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented"
+   ]
+  },
+  {
+   "id": "S06",
+   "text": "Moon Taxi - Running Wild",
+   "read": "Starting from Running Wild.",
+   "ms": 26.6,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.332,
+     "documented": 0.7777777777777778,
+     "tempo": 0.5188742414731116,
+     "jump": 0.2222222222222222,
+     "families": 5,
+     "depth": 1.9,
+     "repeat": 0.09090909090909094,
+     "novelty": 1
+    },
+    "graphRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.313,
+     "documented": 0.5555555555555556,
+     "tempo": 0.5166666666666666,
+     "jump": 1.3333333333333333,
+     "families": 2,
+     "depth": 1.9,
+     "repeat": 0.36363636363636365,
+     "novelty": 0.8
+    },
+    "tagRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.095,
+     "documented": 0.2222222222222222,
+     "tempo": 0.4055555555555555,
+     "jump": 1.6666666666666667,
+     "families": 4,
+     "depth": 1.6,
+     "repeat": 0.19999999999999996,
+     "novelty": 0.7
+    }
+   },
+   "tracks": [
+    "Moon Taxi - Running Wild",
+    "Talking Heads - Born Under Punches (The Heat Goes On)",
+    "Fela Kuti - Lady",
+    "Bobby Byrd - I Know You Got Soul",
+    "Eric B. & Rakim - I Know You Got Soul",
+    "James Brown - Give It Up or Turnit a Loose",
+    "Fela Kuti - Expensive Shit",
+    "Nuyorican Soul, India - Runaway",
+    "Harold Melvin & the Blue Notes - Don't Leave Me This Way",
+    "Teddy Pendergrass - You Can't Hide from Yourself"
+   ],
+   "whys": [
+    "sonic",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "sonic",
+    "documented"
+   ]
+  },
+  {
+   "id": "S07",
+   "text": "A musical journey from Fela Kuti - Water No Get Enemy into dance music",
+   "read": "Starting from Water No Get Enemy. Moving through time along documented links.",
+   "ms": 33.3,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.38,
+     "documented": 0.6666666666666666,
+     "tempo": 0.39999999999999997,
+     "jump": 0.3333333333333333,
+     "families": 4,
+     "depth": 1.8,
+     "repeat": 0.08333333333333337,
+     "novelty": 0.9
+    },
+    "graphRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.313,
+     "documented": 1,
+     "tempo": 0.4416499422246549,
+     "jump": 1.6666666666666667,
+     "families": 2,
+     "depth": 1.6,
+     "repeat": 0.5454545454545454,
+     "novelty": 0.8
+    },
+    "tagRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.125,
+     "documented": 0.4444444444444444,
+     "tempo": 0.4666666666666667,
+     "jump": 1.5555555555555556,
+     "families": 4,
+     "depth": 1.8,
+     "repeat": 0.4,
+     "novelty": 0.8
+    }
+   },
+   "tracks": [
+    "Fela Kuti - Water No Get Enemy",
+    "The J.B.'s - Pass the Peas",
+    "Too $hort - Gettin' It",
+    "Parliament - Mothership Connection (Star Child)",
+    "Dr. Dre - Let Me Ride",
+    "Daft Punk, Giorgio Moroder - Giorgio by Moroder",
+    "Nuyorican Soul, Roy Ayers - Sweet Tears",
+    "Fela Kuti - Lady",
+    "Bobby Byrd - I Know You Got Soul",
+    "Eric B. & Rakim - I Know You Got Soul"
+   ],
+   "whys": [
+    "documented",
+    "sonic",
+    "documented",
+    "documented",
+    "sonic",
+    "sonic",
+    "documented",
+    "documented",
+    "documented"
+   ]
+  },
+  {
+   "id": "S08",
+   "text": "Beastie Boys - Sabotage without getting stuck in the same genre",
+   "read": "Starting from Sabotage. Crossing genres wherever a real connection exists.",
+   "ms": 27.1,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.447,
+     "documented": 0.8888888888888888,
+     "tempo": 0.5451466439331346,
+     "jump": 0.6666666666666666,
+     "families": 4,
+     "depth": 1.6,
+     "repeat": 0,
+     "novelty": 0.8
+    },
+    "graphRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.288,
+     "documented": 0.7777777777777778,
+     "tempo": 0.5,
+     "jump": 1.3333333333333333,
+     "families": 2,
+     "depth": 1.3,
+     "repeat": 0.5,
+     "novelty": 0.7
+    },
+    "tagRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.07,
+     "documented": 0.3333333333333333,
+     "tempo": 0.4999999999999999,
+     "jump": 0.8888888888888888,
+     "families": 2,
+     "depth": 1.3,
+     "repeat": 0.30000000000000004,
+     "novelty": 0.8
+    }
+   },
+   "tracks": [
+    "Beastie Boys - Sabotage",
+    "Run-DMC - Walk This Way",
+    "Rage Against the Machine - Renegades of Funk",
+    "Incredible Bongo Band - Apache",
+    "Grandmaster Flash - The Adventures of Grandmaster Flash on the Wheels of Steel",
+    "Chic - Good Times",
+    "The Sugarhill Gang - Rapper's Delight",
+    "Daft Punk, Nile Rodgers - Get Lucky",
+    "Louie Vega - Deep Inside",
+    "Giorgio Moroder - Chase"
+   ],
+   "whys": [
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "sonic"
+   ]
+  },
+  {
+   "id": "S09",
+   "text": "MFSB - Love Is the Message, move through musical history",
+   "read": "Starting from Love Is the Message. Moving through time along documented links.",
+   "ms": 54.4,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.232,
+     "documented": 0.5555555555555556,
+     "tempo": 0.5118375941584665,
+     "jump": 0,
+     "families": 4,
+     "depth": 2.3,
+     "repeat": 0,
+     "novelty": 0.9
+    },
+    "graphRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.324,
+     "documented": 1,
+     "tempo": 0.5778293426598512,
+     "jump": 1.4444444444444444,
+     "families": 2,
+     "depth": 1.6,
+     "repeat": 0.19999999999999996,
+     "novelty": 0.8
+    },
+    "tagRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.294,
+     "documented": 0.8888888888888888,
+     "tempo": 0.5162967441370268,
+     "jump": 1.1111111111111112,
+     "families": 1,
+     "depth": 1.5,
+     "repeat": 0.19999999999999996,
+     "novelty": 0.7
+    }
+   },
+   "tracks": [
+    "MFSB - Love Is the Message",
+    "Teddy Pendergrass - Only You",
+    "NYC Peech Boys - Don't Make Me Wait",
+    "Frankie Knuckles, Jamie Principle - Baby Wants to Ride",
+    "Robert Owens - I'll Be Your Friend",
+    "De La Soul - Stakes Is High",
+    "The Roots - Dynamite!",
+    "J Dilla - Workinonit",
+    "My Morning Jacket - Touch Me I'm Going to Scream, Pt. 2",
+    "Daft Punk, Giorgio Moroder - Giorgio by Moroder"
+   ],
+   "whys": [
+    "documented",
+    "documented",
+    "documented",
+    "sonic",
+    "sonic",
+    "documented",
+    "documented",
+    "sonic",
+    "sonic"
+   ]
+  },
+  {
+   "id": "S10",
+   "text": "Something for the ride home after a long restaurant shift",
+   "read": "Wind-down: warm, easing from mid to low energy.",
+   "ms": 38.1,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.419,
+     "documented": 0.7777777777777778,
+     "tempo": 0.4833333333333333,
+     "jump": 0.2222222222222222,
+     "families": 3,
+     "depth": 1.6,
+     "repeat": 0.09090909090909094,
+     "novelty": 1
+    },
+    "graphRank": {
+     "pass": false,
+     "fails": [
+      "energy"
+     ],
+     "link": 0.33,
+     "documented": 0.7777777777777778,
+     "tempo": 0.7746227323120057,
+     "jump": 0.8888888888888888,
+     "families": 2,
+     "depth": 1.8,
+     "repeat": 0.3846153846153846,
+     "novelty": 0.7
+    },
+    "tagRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.064,
+     "documented": 0.2222222222222222,
+     "tempo": 0.5194549880884827,
+     "jump": 1.1111111111111112,
+     "families": 2,
+     "depth": 2.2,
+     "repeat": 0.15384615384615385,
+     "novelty": 0.8
+    }
+   },
+   "tracks": [
+    "Frankie Knuckles, Robert Owens - Tears",
+    "A Tribe Called Quest - Find a Way",
+    "The Pharcyde - Runnin'",
+    "Slum Village - Fall in Love",
+    "Common - The Light",
+    "Erykah Badu - Didn't Cha Know",
+    "J Dilla - Time: The Donut of the Heart",
+    "A Tribe Called Quest - Bonita Applebum",
+    "RAMP - Daylight",
+    "Roy Ayers - Everybody Loves the Sunshine"
+   ],
+   "whys": [
+    "sonic",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "sonic",
+    "documented",
+    "documented"
+   ]
+  },
+  {
+   "id": "S11",
+   "text": "Frankie Knuckles in his prime, but two levels deeper",
+   "read": "Starting from Frankie Knuckles. Going 2 depth levels deeper than your setting. \"In his prime\" read as 1984 to 1994.",
+   "ms": 22.7,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.207,
+     "documented": 0.5555555555555556,
+     "tempo": 0.9395202094391237,
+     "jump": 0.5555555555555556,
+     "families": 1,
+     "depth": 2.6,
+     "repeat": 0.16666666666666663,
+     "novelty": 1
+    },
+    "graphRank": {
+     "pass": false,
+     "fails": [
+      "era"
+     ],
+     "link": 0.464,
+     "documented": 0.8888888888888888,
+     "tempo": 0.7698387816947219,
+     "jump": 0.7777777777777778,
+     "families": 2,
+     "depth": 2.4,
+     "repeat": 0.3846153846153846,
+     "novelty": 0.7
+    },
+    "tagRank": {
+     "pass": false,
+     "fails": [
+      "era"
+     ],
+     "link": 0.064,
+     "documented": 0.2222222222222222,
+     "tempo": 0.5194549880884827,
+     "jump": 1.1111111111111112,
+     "families": 2,
+     "depth": 2.2,
+     "repeat": 0.15384615384615385,
+     "novelty": 0.8
+    }
+   },
+   "tracks": [
+    "Frankie Knuckles, Robert Owens - Tears",
+    "Phuture - Acid Tracks",
+    "Ten City - That's the Way Love Is",
+    "Ralphi Rosario - You Used to Hold Me",
+    "Frankie Knuckles, Jamie Principle - Baby Wants to Ride",
+    "Robert Owens - I'll Be Your Friend",
+    "Jesse Saunders - On and On",
+    "Nuyorican Soul - The Nervous Track",
+    "Barbara Tucker - Beautiful People",
+    "India - Love & Happiness (Yemaya y Ochún)"
+   ],
+   "whys": [
+    "sonic",
+    "documented",
+    "sonic",
+    "documented",
+    "documented",
+    "sonic",
+    "sonic",
+    "documented",
+    "documented"
+   ]
+  },
+  {
+   "id": "S12",
+   "text": "Hip-hop with a Hot 97 feel",
+   "read": "Starting from Hot 97 (WQHT). Hot 97 feel: New York rap radio, 1992 to 2001.",
+   "ms": 10.3,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.15,
+     "documented": 0.2222222222222222,
+     "tempo": 0.5499999999999999,
+     "jump": 1,
+     "families": 1,
+     "depth": 1.2,
+     "repeat": 0.09999999999999998,
+     "novelty": 1
+    },
+    "graphRank": {
+     "pass": false,
+     "fails": [
+      "era"
+     ],
+     "link": 0.117,
+     "documented": 0.1111111111111111,
+     "tempo": 0.5499999999999999,
+     "jump": 1.6666666666666667,
+     "families": 1,
+     "depth": 1,
+     "repeat": 0,
+     "novelty": 1
+    },
+    "tagRank": {
+     "pass": false,
+     "fails": [
+      "era"
+     ],
+     "link": 0.06,
+     "documented": 0.2222222222222222,
+     "tempo": 0.5499999999999999,
+     "jump": 0.6666666666666666,
+     "families": 1,
+     "depth": 1.6,
+     "repeat": 0,
+     "novelty": 0.9
+    }
+   },
+   "tracks": [
+    "Nas - N.Y. State of Mind",
+    "Gang Starr - Mass Appeal",
+    "Pete Rock & C.L. Smooth - They Reminisce Over You (T.R.O.Y.)",
+    "The Notorious B.I.G. - Juicy",
+    "Mobb Deep - Shook Ones, Pt. II",
+    "Wu-Tang Clan - C.R.E.A.M.",
+    "A Tribe Called Quest - Find a Way",
+    "De La Soul - Stakes Is High",
+    "The Notorious B.I.G. - Hypnotize",
+    "M.O.P. - Ante Up"
+   ],
+   "whys": [
+    "documented",
+    "sonic",
+    "sonic",
+    "sonic",
+    "sonic",
+    "sonic",
+    "documented",
+    "sonic",
+    "sonic"
+   ]
+  },
+  {
+   "id": "S13",
+   "text": "Funky but not necessarily dance music",
+   "read": "Groove first. Keeping it off the club floor.",
+   "ms": 22.2,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.334,
+     "documented": 0.6666666666666666,
+     "tempo": 0.7894508960463427,
+     "jump": 0.4444444444444444,
+     "families": 1,
+     "depth": 1.5,
+     "repeat": 0.09999999999999998,
+     "novelty": 0.7
+    },
+    "graphRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.501,
+     "documented": 1,
+     "tempo": 0.6022008857055628,
+     "jump": 2.6666666666666665,
+     "families": 1,
+     "depth": 1.6,
+     "repeat": 0.7,
+     "novelty": 0.9
+    },
+    "tagRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.069,
+     "documented": 0.4444444444444444,
+     "tempo": 0.537229337245327,
+     "jump": 1.2222222222222223,
+     "families": 1,
+     "depth": 1.5,
+     "repeat": 0.09999999999999998,
+     "novelty": 0.7
+    }
+   },
+   "tracks": [
+    "Teddy Pendergrass - Only You",
+    "People's Choice - Do It Any Way You Wanna",
+    "George Clinton - Atomic Dog",
+    "Funkadelic - (Not Just) Knee Deep",
+    "Parliament - Flash Light",
+    "Zapp - More Bounce to the Ounce",
+    "Bobby Byrd - I Know You Got Soul",
+    "James Brown - Cold Sweat",
+    "The J.B.'s - Pass the Peas",
+    "Parliament - Mothership Connection (Star Child)"
+   ],
+   "whys": [
+    "documented",
+    "sonic",
+    "documented",
+    "documented",
+    "documented",
+    "sonic",
+    "documented",
+    "documented",
+    "sonic"
+   ]
+  },
+  {
+   "id": "S14",
+   "text": "Start with disco and get progressively more electronic",
+   "read": "Starting from Disco and the New York underground. Opening in disco and moving forward in time toward electronic.",
+   "ms": 30.6,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.153,
+     "documented": 0.4444444444444444,
+     "tempo": 0.6595622869112522,
+     "jump": 1.1111111111111112,
+     "families": 3,
+     "depth": 1.7,
+     "repeat": 0,
+     "novelty": 0.9
+    },
+    "graphRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.375,
+     "documented": 1,
+     "tempo": 0.4528733244541936,
+     "jump": 1.2222222222222223,
+     "families": 3,
+     "depth": 2.5,
+     "repeat": 0.09999999999999998,
+     "novelty": 1
+    },
+    "tagRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.201,
+     "documented": 0.4444444444444444,
+     "tempo": 0.6510753595614406,
+     "jump": 0.8888888888888888,
+     "families": 2,
+     "depth": 2.1,
+     "repeat": 0.19999999999999996,
+     "novelty": 1
+    }
+   },
+   "tracks": [
+    "Inner Life - Ain't No Mountain High Enough",
+    "NYC Peech Boys - Don't Make Me Wait",
+    "Beastie Boys - Shake Your Rump",
+    "Kenny \"Dope\" Gonzalez - The Bomb! (These Sounds Fall into My Mind)",
+    "Nuyorican Soul, India - Runaway",
+    "Daft Punk - Around the World",
+    "Stardust - Music Sounds Better with You",
+    "Modjo - Lady (Hear Me Tonight)",
+    "Barbara Tucker - Beautiful People",
+    "David Morales - Needin' U"
+   ],
+   "whys": [
+    "documented",
+    "sonic",
+    "sonic",
+    "documented",
+    "sonic",
+    "documented",
+    "sonic",
+    "sonic",
+    "documented"
+   ]
+  },
+  {
+   "id": "S15",
+   "text": "Give me something that makes me feel like I'm in a record shop in 1997",
+   "read": "Era: 1992 to 1998. Record-shop mode: digger favorites, depth 3 or deeper.",
+   "ms": 5.8,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.255,
+     "documented": 0.5555555555555556,
+     "tempo": 0.8047074837926238,
+     "jump": 0.3333333333333333,
+     "families": 1,
+     "depth": 3,
+     "repeat": 0.09090909090909094,
+     "novelty": 1
+    },
+    "graphRank": {
+     "pass": false,
+     "fails": [
+      "era"
+     ],
+     "link": 0.387,
+     "documented": 1,
+     "tempo": 0.6375917392046424,
+     "jump": 1,
+     "families": 3,
+     "depth": 2.4,
+     "repeat": 0.25,
+     "novelty": 1
+    },
+    "tagRank": {
+     "pass": false,
+     "fails": [
+      "era"
+     ],
+     "link": 0.009,
+     "documented": 0.1111111111111111,
+     "tempo": 0.5725607936360925,
+     "jump": 1.4444444444444444,
+     "families": 3,
+     "depth": 2.8,
+     "repeat": 0,
+     "novelty": 1
+    }
+   },
+   "tracks": [
+    "Nuyorican Soul - The Nervous Track",
+    "Masters at Work - MAW Expensive (A Tribute to Fela)",
+    "Barbara Tucker - Beautiful People",
+    "Louie Vega - Deep Inside",
+    "India - Love & Happiness (Yemaya y Ochún)",
+    "Mariah Carey - Fantasy (Def Club Mix)",
+    "Kerri Chandler - Rain",
+    "Nuyorican Soul, Roy Ayers - Sweet Tears",
+    "Daft Punk - Teachers",
+    "Motorbass - Flying Fingers"
+   ],
+   "whys": [
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "sonic",
+    "sonic",
+    "documented",
+    "sonic",
+    "sonic"
+   ]
+  },
+  {
+   "id": "S16",
+   "text": "High-energy music for playing Dota",
+   "read": "Sustained high energy, no lulls.",
+   "ms": 20,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.321,
+     "documented": 0.7777777777777778,
+     "tempo": 0.9015215939130046,
+     "jump": 0.1111111111111111,
+     "families": 1,
+     "depth": 1.8,
+     "repeat": 0.19999999999999996,
+     "novelty": 1
+    },
+    "graphRank": {
+     "pass": false,
+     "fails": [
+      "energy"
+     ],
+     "link": 0.457,
+     "documented": 1,
+     "tempo": 0.4659832451499118,
+     "jump": 2.7777777777777777,
+     "families": 1,
+     "depth": 1.8,
+     "repeat": 0.6,
+     "novelty": 0.9
+    },
+    "tagRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.31,
+     "documented": 1,
+     "tempo": 0.6388323999191359,
+     "jump": 0.7777777777777778,
+     "families": 1,
+     "depth": 1.9,
+     "repeat": 0.30000000000000004,
+     "novelty": 1
+    }
+   },
+   "tracks": [
+    "Teddy Pendergrass - The More I Get, the More I Want",
+    "Evelyn \"Champagne\" King - Shame",
+    "Giorgio Moroder - Chase",
+    "Donna Summer - I Feel Love",
+    "Harold Melvin & the Blue Notes - Bad Luck",
+    "The O'Jays - I Love Music",
+    "Loleatta Holloway - Hit and Run",
+    "Double Exposure - Ten Percent",
+    "Harold Melvin & the Blue Notes - The Love I Lost",
+    "Teddy Pendergrass - You Can't Hide from Yourself"
+   ],
+   "whys": [
+    "sonic",
+    "sonic",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented"
+   ]
+  },
+  {
+   "id": "S17",
+   "text": "A cooking playlist that is groovy without becoming club music",
+   "read": "Cooking: warm, mid energy, nothing harsh. Groove first. Keeping it off the club floor.",
+   "ms": 16,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.234,
+     "documented": 0.4444444444444444,
+     "tempo": 0.5499999999999999,
+     "jump": 0.3333333333333333,
+     "families": 1,
+     "depth": 1.6,
+     "repeat": 0,
+     "novelty": 1
+    },
+    "graphRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.377,
+     "documented": 1,
+     "tempo": 0.5077635327635328,
+     "jump": 1.8888888888888888,
+     "families": 2,
+     "depth": 1.4,
+     "repeat": 0.30000000000000004,
+     "novelty": 0.7
+    },
+    "tagRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.144,
+     "documented": 0.3333333333333333,
+     "tempo": 0.5491963661774982,
+     "jump": 0.6666666666666666,
+     "families": 2,
+     "depth": 1.5,
+     "repeat": 0,
+     "novelty": 0.9
+    }
+   },
+   "tracks": [
+    "Too $hort - Gettin' It",
+    "A Tribe Called Quest - Find a Way",
+    "The Pharcyde - Runnin'",
+    "Slum Village - Fall in Love",
+    "Common - The Light",
+    "The Roots - What They Do",
+    "Souls of Mischief - 93 'til Infinity",
+    "E-40 - Sprinkle Me",
+    "Dr. Dre - Let Me Ride",
+    "Del the Funky Homosapien - Mistadobalina"
+   ],
+   "whys": [
+    "sonic",
+    "documented",
+    "documented",
+    "documented",
+    "sonic",
+    "sonic",
+    "sonic",
+    "documented",
+    "sonic"
+   ]
+  },
+  {
+   "id": "S18",
+   "text": "Teach my father hip-hop through his background in alternative rock",
+   "read": "Bridge: open in rock, cross over on records that belong to both worlds, land in hip-hop.",
+   "ms": 10.2,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.3,
+     "documented": 0.6666666666666666,
+     "tempo": 0.5,
+     "jump": 1.7777777777777777,
+     "families": 2,
+     "depth": 1.8,
+     "repeat": 0,
+     "novelty": 1
+    },
+    "graphRank": {
+     "pass": false,
+     "fails": [
+      "off-genre"
+     ],
+     "link": 0.361,
+     "documented": 0.7777777777777778,
+     "tempo": 0.4388888888888889,
+     "jump": 1.8888888888888888,
+     "families": 3,
+     "depth": 1.9,
+     "repeat": 0.4545454545454546,
+     "novelty": 0.7
+    },
+    "tagRank": {
+     "pass": false,
+     "fails": [
+      "off-genre"
+     ],
+     "link": 0.067,
+     "documented": 0.1111111111111111,
+     "tempo": 0.48456790123456794,
+     "jump": 1.1111111111111112,
+     "families": 3,
+     "depth": 1.8,
+     "repeat": 0.07692307692307687,
+     "novelty": 0.7
+    }
+   },
+   "tracks": [
+    "My Morning Jacket - Wordless Chorus",
+    "The Roots, Jim James - Dear God 2.0",
+    "Run-DMC - Walk This Way",
+    "Rage Against the Machine - Renegades of Funk",
+    "Beck - Where It's At",
+    "Beastie Boys - Shake Your Rump",
+    "J Dilla - Workinonit",
+    "De La Soul - Stakes Is High",
+    "A Tribe Called Quest - Find a Way",
+    "The Pharcyde - Runnin'"
+   ],
+   "whys": [
+    "documented",
+    "sonic",
+    "documented",
+    "sonic",
+    "documented",
+    "sonic",
+    "documented",
+    "documented",
+    "documented"
+   ]
+  },
+  {
+   "id": "S19",
+   "text": "An obscure New York garage recording",
+   "read": "Starting from New York garage. Digging: depth 4 or deeper.",
+   "ms": 15.7,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.34,
+     "documented": 0.75,
+     "tempo": 0.7413978494623656,
+     "jump": 0.5,
+     "families": 1,
+     "depth": 3,
+     "repeat": 0,
+     "novelty": 1
+    },
+    "graphRank": {
+     "pass": false,
+     "fails": [
+      "too shallow"
+     ],
+     "link": 0.443,
+     "documented": 1,
+     "tempo": 0.41341303470540763,
+     "jump": 1,
+     "families": 2,
+     "depth": 2.6,
+     "repeat": 0,
+     "novelty": 1
+    },
+    "tagRank": {
+     "pass": false,
+     "fails": [
+      "too shallow"
+     ],
+     "link": 0.239,
+     "documented": 0.5,
+     "tempo": 0.5033602150537634,
+     "jump": 1,
+     "families": 2,
+     "depth": 2.4,
+     "repeat": 0,
+     "novelty": 1
+    }
+   },
+   "tracks": [
+    "NYC Peech Boys - Don't Make Me Wait",
+    "Nuyorican Soul, Roy Ayers - Sweet Tears",
+    "Masters at Work - MAW Expensive (A Tribute to Fela)",
+    "Barbara Tucker - Beautiful People",
+    "India - Love & Happiness (Yemaya y Ochún)"
+   ],
+   "whys": [
+    "sonic",
+    "documented",
+    "documented",
+    "documented"
+   ]
+  },
+  {
+   "id": "S20",
+   "text": "A historically grounded path connecting Gamble & Huff and the Soulquarians",
+   "read": "Starting from The Soulquarians, Gamble & Huff. Moving through time along documented links.",
+   "ms": 26.1,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.183,
+     "documented": 0.3333333333333333,
+     "tempo": 0.672853542772457,
+     "jump": 0.4444444444444444,
+     "families": 4,
+     "depth": 2,
+     "repeat": 0,
+     "novelty": 1
+    },
+    "graphRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.501,
+     "documented": 1,
+     "tempo": 0.5930985630439182,
+     "jump": 2.5555555555555554,
+     "families": 1,
+     "depth": 1.6,
+     "repeat": 0.7,
+     "novelty": 0.9
+    },
+    "tagRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.222,
+     "documented": 0.7777777777777778,
+     "tempo": 0.7195879967689535,
+     "jump": 0.4444444444444444,
+     "families": 1,
+     "depth": 1.9,
+     "repeat": 0.30000000000000004,
+     "novelty": 1
+    }
+   },
+   "tracks": [
+    "Teddy Pendergrass - You Can't Hide from Yourself",
+    "D Train - You're the One for Me",
+    "Phuture - Acid Tracks",
+    "Ten City - That's the Way Love Is",
+    "Barbara Tucker - Beautiful People",
+    "Nuyorican Soul, India - Runaway",
+    "The Roots - The Next Movement",
+    "D'Angelo - Spanish Joint",
+    "J Dilla - Workinonit",
+    "Moon Taxi - Running Wild"
+   ],
+   "whys": [
+    "sonic",
+    "sonic",
+    "documented",
+    "sonic",
+    "documented",
+    "documented",
+    "sonic",
+    "sonic",
+    "sonic"
+   ]
+  },
+  {
+   "id": "S21",
+   "text": "Connect Parliament-Funkadelic to Bay Area hip-hop",
+   "read": "Starting from Parliament, Bay Area hip-hop.",
+   "ms": 32.3,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.387,
+     "documented": 0.8888888888888888,
+     "tempo": 0.39999999999999997,
+     "jump": 0.4444444444444444,
+     "families": 4,
+     "depth": 1.9,
+     "repeat": 0.19999999999999996,
+     "novelty": 1
+    },
+    "graphRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.347,
+     "documented": 0.8888888888888888,
+     "tempo": 0.4333333333333333,
+     "jump": 2.2222222222222223,
+     "families": 2,
+     "depth": 1.3,
+     "repeat": 0.19999999999999996,
+     "novelty": 0.8
+    },
+    "tagRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.089,
+     "documented": 0.3333333333333333,
+     "tempo": 0.44475008989572096,
+     "jump": 1,
+     "families": 2,
+     "depth": 1.4,
+     "repeat": 0.09999999999999998,
+     "novelty": 0.7
+    }
+   },
+   "tracks": [
+    "Digital Underground - The Humpty Dance",
+    "Parliament - Mothership Connection (Star Child)",
+    "Too $hort - Gettin' It",
+    "The J.B.'s - Pass the Peas",
+    "Fela Kuti - Lady",
+    "Bobby Byrd - I Know You Got Soul",
+    "Eric B. & Rakim - I Know You Got Soul",
+    "The J.B.'s - The Grunt",
+    "Fela Kuti - Gentleman",
+    "Talking Heads - Born Under Punches (The Heat Goes On)"
+   ],
+   "whys": [
+    "documented",
+    "documented",
+    "sonic",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented"
+   ]
+  },
+  {
+   "id": "S22",
+   "text": "Late-night drive, hypnotic",
+   "read": "Late-night: hypnotic, lower energy.",
+   "ms": 23.2,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.3,
+     "documented": 0.6666666666666666,
+     "tempo": 0.5499999999999999,
+     "jump": 0.5555555555555556,
+     "families": 1,
+     "depth": 1.9,
+     "repeat": 0.09999999999999998,
+     "novelty": 1
+    },
+    "graphRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.474,
+     "documented": 1,
+     "tempo": 0.5333333333333333,
+     "jump": 1.4444444444444444,
+     "families": 2,
+     "depth": 1.9,
+     "repeat": 0.19999999999999996,
+     "novelty": 1
+    },
+    "tagRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.161,
+     "documented": 0.3333333333333333,
+     "tempo": 0.4833333333333333,
+     "jump": 0.6666666666666666,
+     "families": 3,
+     "depth": 1.5,
+     "repeat": 0.4545454545454546,
+     "novelty": 0.9
+    }
+   },
+   "tracks": [
+    "Slum Village - Fall in Love",
+    "Common - The Light",
+    "J Dilla - Time: The Donut of the Heart",
+    "The Roots - What They Do",
+    "OutKast - SpottieOttieDopaliscious",
+    "UGK - One Day",
+    "J Dilla - Think Twice",
+    "A Tribe Called Quest - Find a Way",
+    "The Pharcyde - Runnin'",
+    "Madvillain - Accordion"
+   ],
+   "whys": [
+    "documented",
+    "documented",
+    "sonic",
+    "sonic",
+    "sonic",
+    "documented",
+    "documented",
+    "documented",
+    "documented"
+   ]
+  },
+  {
+   "id": "S23",
+   "text": "Sunday morning soul, deep cuts",
+   "read": "Digging: depth 4 or deeper. Morning: warm and unhurried.",
+   "ms": 11.9,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.282,
+     "documented": 0.5555555555555556,
+     "tempo": 0.5333333333333332,
+     "jump": 0.6666666666666666,
+     "families": 2,
+     "depth": 2.7,
+     "repeat": 0,
+     "novelty": 1
+    },
+    "graphRank": {
+     "pass": false,
+     "fails": [
+      "off-genre",
+      "too shallow"
+     ],
+     "link": 0.104,
+     "documented": 0.1111111111111111,
+     "tempo": 0.5166666666666667,
+     "jump": 2.111111111111111,
+     "families": 3,
+     "depth": 2.4,
+     "repeat": 0,
+     "novelty": 1
+    },
+    "tagRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.055,
+     "documented": 0.1111111111111111,
+     "tempo": 0.4833333333333333,
+     "jump": 0.7777777777777778,
+     "families": 3,
+     "depth": 2.6,
+     "repeat": 0.08333333333333337,
+     "novelty": 0.9
+    }
+   },
+   "tracks": [
+    "Arthur Verocai - Na Boca do Sol",
+    "Tim Maia - Imunização Racional (Que Beleza)",
+    "D'Angelo, Nile Rodgers, Roy Hargrove - Water No Get Enemy (Red Hot + Riot)",
+    "Sister Sledge - Thinking of You",
+    "The Roots - Wake Up Everybody",
+    "Harold Melvin & the Blue Notes - Wake Up Everybody",
+    "Dexter Wansel - The Sweetest Pain",
+    "The Jones Girls - Nights Over Egypt",
+    "Leroy Hutson - All Because of You",
+    "Donny Hathaway - The Ghetto"
+   ],
+   "whys": [
+    "sonic",
+    "sonic",
+    "documented",
+    "sonic",
+    "documented",
+    "documented",
+    "documented",
+    "sonic",
+    "documented"
+   ]
+  },
+  {
+   "id": "S24",
+   "text": "Dancefloor set starting from Chic - Good Times",
+   "read": "Starting from Good Times. Dancefloor-compatible sequencing.",
+   "ms": 31.4,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.416,
+     "documented": 0.8888888888888888,
+     "tempo": 0.7836490165029989,
+     "jump": 0.7777777777777778,
+     "families": 2,
+     "depth": 1.8,
+     "repeat": 0.09999999999999998,
+     "novelty": 0.8
+    },
+    "graphRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.376,
+     "documented": 0.8888888888888888,
+     "tempo": 0.41846082390279316,
+     "jump": 0.8888888888888888,
+     "families": 4,
+     "depth": 1.5,
+     "repeat": 0.18181818181818177,
+     "novelty": 0.8
+    },
+    "tagRank": {
+     "pass": true,
+     "fails": [],
+     "link": 0.149,
+     "documented": 0.3333333333333333,
+     "tempo": 0.5654161856467935,
+     "jump": 0.5555555555555556,
+     "families": 2,
+     "depth": 1.3,
+     "repeat": 0.09999999999999998,
+     "novelty": 0.6
+    }
+   },
+   "tracks": [
+    "Chic - Good Times",
+    "The Sugarhill Gang - Rapper's Delight",
+    "Grandmaster Flash - The Adventures of Grandmaster Flash on the Wheels of Steel",
+    "Incredible Bongo Band - Apache",
+    "James Brown - Give It Up or Turnit a Loose",
+    "Bobby Byrd - I Know You Got Soul",
+    "Sister Sledge - He's the Greatest Dancer",
+    "Chic - I Want Your Love",
+    "Instant Funk - I Got My Mind Made Up (You Can Get It Girl)",
+    "Loose Joints - Is It All Over My Face"
+   ],
+   "whys": [
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "sonic",
+    "documented"
+   ]
+  },
+  {
+   "id": "S25",
+   "text": "Introduce me to unfamiliar Brazilian and Afrobeat records",
+   "read": "Starting from Afrobeat. Favoring records you have not marked as known.",
+   "ms": 10.8,
+   "m": {
+    "crate": {
+     "pass": true,
+     "fails": [],
+     "link": 0.197,
+     "documented": 0.4444444444444444,
+     "tempo": 0.5517323775388291,
+     "jump": 0.5555555555555556,
+     "families": 2,
+     "depth": 3.2,
+     "repeat": 0.08333333333333337,
+     "novelty": 1
+    },
+    "graphRank": {
+     "pass": false,
+     "fails": [
+      "off-genre",
+      "too shallow"
+     ],
+     "link": 0.238,
+     "documented": 0.6666666666666666,
+     "tempo": 0.4833333333333333,
+     "jump": 1.2222222222222223,
+     "families": 2,
+     "depth": 2.4,
+     "repeat": 0.4545454545454546,
+     "novelty": 0.8
+    },
+    "tagRank": {
+     "pass": false,
+     "fails": [
+      "off-genre"
+     ],
+     "link": 0.21,
+     "documented": 0.5555555555555556,
+     "tempo": 0.5,
+     "jump": 0.4444444444444444,
+     "families": 2,
+     "depth": 2.9,
+     "repeat": 0.3076923076923077,
+     "novelty": 0.9
+    }
+   },
+   "tracks": [
+    "Tony Allen - Afro Disco Beat",
+    "Fela Kuti - Lady",
+    "Roy Ayers, Fela Kuti - 2000 Blacks Got to Be Free",
+    "Masters at Work - MAW Expensive (A Tribute to Fela)",
+    "Nuyorican Soul - The Nervous Track",
+    "Osibisa - Music for Gong Gong",
+    "Willie Colón, Héctor Lavoe - Che Che Colé",
+    "Gilberto Gil - Refavela",
+    "William Onyeabor - Fantastic Man",
+    "Ebo Taylor - Heaven"
+   ],
+   "whys": [
+    "documented",
+    "documented",
+    "documented",
+    "documented",
+    "sonic",
+    "sonic",
+    "sonic",
+    "sonic",
+    "sonic"
+   ]
+  }
+ ]
+}

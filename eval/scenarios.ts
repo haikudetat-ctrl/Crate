@@ -1,0 +1,30 @@
+import { FlowOpts } from '../src/engine/flow';
+/** 25 benchmark scenarios. `text` goes through the intent parser; `opts` are applied on top. `expect` is machine-checkable. */
+export interface Scenario { id: string; text: string; opts?: Partial<FlowOpts>; n?: number; depth?: number; expect?: { minFamilies?: number; maxFamilies?: number; families?: string[]; notGenres?: string[]; minMeanDepth?: number; energy?: [number, number]; era?: [number, number]; mustStart?: string } }
+export const SCENARIOS: Scenario[] = [
+  { id: 'S01', text: "Five tracks following David Morales - Needin' U without staying exclusively in house", n: 5, expect: { minFamilies: 2, mustStart: 'needin-u' } },
+  { id: 'S02', text: 'High-energy hip-hop following Too $hort - Blow the Whistle', opts: { families: ['hiphop'] }, expect: { families: ['hiphop'], energy: [7, 10], mustStart: 'blow-the-whistle' } },
+  { id: 'S03', text: 'Frankie Knuckles - Your Love, maintain the groove', expect: { maxFamilies: 2, mustStart: 'your-love' } },
+  { id: 'S04', text: 'Missy Elliott - Work It, explore the samples', expect: { mustStart: 'work-it' } },
+  { id: 'S05', text: 'Primus - Jerry Was a Race Car Driver, cross genres', opts: { objective: 'cross' }, expect: { minFamilies: 2, mustStart: 'jerry-race-car' } },
+  { id: 'S06', text: 'Moon Taxi - Running Wild', opts: { objective: 'cross' }, expect: { mustStart: 'running-wild' } },
+  { id: 'S07', text: 'A musical journey from Fela Kuti - Water No Get Enemy into dance music', opts: { objective: 'cross' }, expect: { minFamilies: 2, mustStart: 'water-no-get-enemy' } },
+  { id: 'S08', text: 'Beastie Boys - Sabotage without getting stuck in the same genre', expect: { minFamilies: 2, mustStart: 'sabotage' } },
+  { id: 'S09', text: 'MFSB - Love Is the Message, move through musical history', expect: { mustStart: 'love-is-message' } },
+  { id: 'S10', text: 'Something for the ride home after a long restaurant shift', expect: { energy: [1, 6] } },
+  { id: 'S11', text: 'Frankie Knuckles in his prime, but two levels deeper', expect: { era: [1982, 1996], minMeanDepth: 2.2 } },
+  { id: 'S12', text: 'Hip-hop with a Hot 97 feel', expect: { families: ['hiphop'], era: [1992, 2001] } },
+  { id: 'S13', text: 'Funky but not necessarily dance music', expect: { notGenres: ['house', 'techno', 'french-house', 'garage'] } },
+  { id: 'S14', text: 'Start with disco and get progressively more electronic', expect: { families: ['soul', 'dance'] } },
+  { id: 'S15', text: "Give me something that makes me feel like I'm in a record shop in 1997", expect: { era: [1992, 1998], minMeanDepth: 2.3 } },
+  { id: 'S16', text: 'High-energy music for playing Dota', expect: { energy: [7, 10] } },
+  { id: 'S17', text: 'A cooking playlist that is groovy without becoming club music', expect: { energy: [3, 8], notGenres: ['house', 'techno', 'french-house', 'garage'] } },
+  { id: 'S18', text: 'Teach my father hip-hop through his background in alternative rock', expect: { families: ['rock', 'hiphop'], minFamilies: 2 } },
+  { id: 'S19', text: 'An obscure New York garage recording', opts: { seeds: ['m-garage'] }, n: 5, depth: 4, expect: { minMeanDepth: 2.8 } },
+  { id: 'S20', text: 'A historically grounded path connecting Gamble & Huff and the Soulquarians', opts: { seeds: ['gamble-huff', 'm-soulquarians'], objective: 'history' }, expect: {} },
+  { id: 'S21', text: 'Connect Parliament-Funkadelic to Bay Area hip-hop', opts: { seeds: ['parliament', 'm-bay-rap'], objective: 'cross' }, expect: { minFamilies: 2 } },
+  { id: 'S22', text: 'Late-night drive, hypnotic', expect: { energy: [1, 6] } },
+  { id: 'S23', text: 'Sunday morning soul, deep cuts', opts: { families: ['soul'] }, expect: { families: ['soul'], minMeanDepth: 2.5 } },
+  { id: 'S24', text: 'Dancefloor set starting from Chic - Good Times', opts: { objective: 'dancefloor' }, expect: { energy: [5, 10], mustStart: 'good-times' } },
+  { id: 'S25', text: 'Introduce me to unfamiliar Brazilian and Afrobeat records', opts: { families: ['global'], objective: 'unfamiliar' }, depth: 3, expect: { families: ['global'], minMeanDepth: 2.5 } },
+];
